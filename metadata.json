@@ -1,0 +1,6 @@
+{
+  "name": "Sonómetro",
+  "description": "Medidor nativo de decibelios en tiempo real con analizador de espectro FFT, ponderación dB(A)/dB(Z), calibración e historial local de mediciones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
